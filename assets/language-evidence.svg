@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="712" viewBox="0 0 920 712" role="img" aria-labelledby="title desc">
+<title id="title">语言与代表作品 · jeromexiong</title>
+<desc id="desc">代表仓库的语言构成、Star 按主语言分布，以及语言定位建议。数据自动从 GitHub API 生成。</desc>
+<defs><linearGradient id="cardBg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#151D2B"/><stop offset="1" stop-color="#0C121D"/></linearGradient><clipPath id="barClip0"><rect x="27.0" y="117.6" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip1"><rect x="27.0" y="194.8" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip2"><rect x="27.0" y="272.0" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip3"><rect x="27.0" y="349.1" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip4"><rect x="27.0" y="426.3" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip5"><rect x="27.0" y="503.4" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip6"><rect x="27.0" y="580.6" width="494.3" height="9.0" rx="4.5"/></clipPath><clipPath id="barClip7"><rect x="27.0" y="657.7" width="494.3" height="9.0" rx="4.5"/></clipPath></defs>
+<rect x="0.0" y="0.0" width="548.30" height="711.60" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<rect x="566.3" y="0.0" width="353.70" height="282.60" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<rect x="566.3" y="300.6" width="353.70" height="385.70" rx="20" fill="url(#cardBg)" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<rect x="27.0" y="32.5" width="7.00" height="7.00" rx="2.0" fill="#58A6FF"/>
+<text x="42.0" y="41.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="16" font-weight="650" fill="#EEF4FA" text-anchor="start">代表仓库 · 语言构成</text>
+<text x="27.0" y="66.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.5" font-weight="400" fill="#8597AB" text-anchor="start">前三行是经典星标项目，后五行是当前在做的事。</text>
+<text x="521.3" y="39.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="400" fill="#7088A1" text-anchor="end">色带 = 仓库内字节占比</text>
+<line x1="27.0" y1="157.5" x2="521.3" y2="157.5" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="105.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">audio_manager</text>
+<text x="135.5" y="105.4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">跨端 Flutter 音频插件</text>
+<rect x="480.0" y="89.4" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="103.7" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2020</text>
+<rect x="432.7" y="89.4" width="41.30" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="453.3" y="103.7" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 97</text>
+<rect x="27.0" y="117.6" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip0)"><rect x="27.0" y="117.6" width="334.57" height="9.00" rx="0" fill="#00B4AB"/><rect x="361.3" y="117.6" width="87.35" height="9.00" rx="0" fill="#F34B7D"/><rect x="448.4" y="117.6" width="37.84" height="9.00" rx="0" fill="#DA3434"/><rect x="486.0" y="117.6" width="30.26" height="9.00" rx="0" fill="#8B949E"/><rect x="516.0" y="117.6" width="3.56" height="9.00" rx="0" fill="#CC342D"/><rect x="519.3" y="117.6" width="2.21" height="9.00" rx="0" fill="#E34C26"/></g>
+<rect x="27.0" y="137.7" width="6.00" height="6.00" rx="1.6" fill="#00B4AB"/>
+<text x="38.0" y="143.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Dart 68%</text>
+<rect x="102.2" y="137.7" width="6.00" height="6.00" rx="1.6" fill="#F34B7D"/>
+<text x="113.2" y="143.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">C++ 18%</text>
+<rect x="171.0" y="137.7" width="6.00" height="6.00" rx="1.6" fill="#DA3434"/>
+<text x="182.0" y="143.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">CMake 8%</text>
+<rect x="246.2" y="137.7" width="6.00" height="6.00" rx="1.6" fill="#8B949E"/>
+<text x="257.2" y="143.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">C 6%</text>
+<text x="295.8" y="143.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#64788E" text-anchor="start">+1</text>
+<line x1="27.0" y1="234.7" x2="521.3" y2="234.7" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="182.4" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">cover-moments</text>
+<text x="135.5" y="182.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">高帧率仿朋友圈滑动</text>
+<rect x="480.0" y="166.5" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="180.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2020</text>
+<rect x="432.7" y="166.5" width="41.30" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="453.3" y="180.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 20</text>
+<rect x="27.0" y="194.8" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip1)"><rect x="27.0" y="194.8" width="483.51" height="9.00" rx="0" fill="#F05138"/><rect x="510.3" y="194.8" width="10.21" height="9.00" rx="0" fill="#438EFF"/><rect x="520.2" y="194.8" width="1.33" height="9.00" rx="0" fill="#CC342D"/></g>
+<rect x="27.0" y="214.8" width="6.00" height="6.00" rx="1.6" fill="#F05138"/>
+<text x="38.0" y="220.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Swift 98%</text>
+<rect x="108.6" y="214.8" width="6.00" height="6.00" rx="1.6" fill="#438EFF"/>
+<text x="119.6" y="220.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Objective-C 2%</text>
+<line x1="27.0" y1="311.8" x2="521.3" y2="311.8" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="259.6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">vue-video-demo</text>
+<text x="143.1" y="259.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">Vue 实时流 RTMP / HLS 播放</text>
+<rect x="480.0" y="243.7" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="258.0" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2019</text>
+<rect x="432.7" y="243.7" width="41.30" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="453.3" y="258.0" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 20</text>
+<rect x="27.0" y="272.0" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip2)"><rect x="27.0" y="272.0" width="273.94" height="9.00" rx="0" fill="#41B883"/><rect x="300.7" y="272.0" width="125.41" height="9.00" rx="0" fill="#F1E05A"/><rect x="425.9" y="272.0" width="85.53" height="9.00" rx="0" fill="#BC8CFF"/><rect x="511.1" y="272.0" width="10.42" height="9.00" rx="0" fill="#E34C26"/></g>
+<rect x="27.0" y="292.0" width="6.00" height="6.00" rx="1.6" fill="#41B883"/>
+<text x="38.0" y="298.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Vue 55%</text>
+<rect x="95.8" y="292.0" width="6.00" height="6.00" rx="1.6" fill="#F1E05A"/>
+<text x="106.8" y="298.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">JavaScript 25%</text>
+<rect x="209.4" y="292.0" width="6.00" height="6.00" rx="1.6" fill="#BC8CFF"/>
+<text x="220.4" y="298.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">CSS 17%</text>
+<rect x="278.2" y="292.0" width="6.00" height="6.00" rx="1.6" fill="#E34C26"/>
+<text x="289.2" y="298.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">HTML 2%</text>
+<line x1="27.0" y1="389.0" x2="521.3" y2="389.0" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="336.7" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">sm-crypto-x</text>
+<text x="120.4" y="336.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">uni-app x · 单一 Rust 核心</text>
+<rect x="480.0" y="320.8" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="335.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2026</text>
+<rect x="439.0" y="320.8" width="35.00" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="456.5" y="335.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 1</text>
+<rect x="27.0" y="349.1" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip3)"><rect x="27.0" y="349.1" width="319.56" height="9.00" rx="0" fill="#F1E05A"/><rect x="346.3" y="349.1" width="119.57" height="9.00" rx="0" fill="#DEA584"/><rect x="465.6" y="349.1" width="30.49" height="9.00" rx="0" fill="#F34B7D"/><rect x="495.9" y="349.1" width="16.75" height="9.00" rx="0" fill="#89E051"/><rect x="512.4" y="349.1" width="5.07" height="9.00" rx="0" fill="#8B949E"/><rect x="517.2" y="349.1" width="4.36" height="9.00" rx="0" fill="#4B8BBE"/></g>
+<rect x="27.0" y="369.1" width="6.00" height="6.00" rx="1.6" fill="#F1E05A"/>
+<text x="38.0" y="375.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">JavaScript 65%</text>
+<rect x="140.6" y="369.1" width="6.00" height="6.00" rx="1.6" fill="#DEA584"/>
+<text x="151.6" y="375.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Rust 24%</text>
+<rect x="215.8" y="369.1" width="6.00" height="6.00" rx="1.6" fill="#F34B7D"/>
+<text x="226.8" y="375.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">C++ 6%</text>
+<rect x="278.2" y="369.1" width="6.00" height="6.00" rx="1.6" fill="#89E051"/>
+<text x="289.2" y="375.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Shell 3%</text>
+<text x="353.4" y="375.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#64788E" text-anchor="start">+2</text>
+<line x1="27.0" y1="466.2" x2="521.3" y2="466.2" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="413.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">sm_crypto_flutter</text>
+<text x="165.8" y="414.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">纯 Dart 国密实现</text>
+<rect x="480.0" y="398.0" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="412.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2026</text>
+<rect x="27.0" y="426.3" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip4)"><rect x="27.0" y="426.3" width="468.48" height="9.00" rx="0" fill="#00B4AB"/><rect x="495.2" y="426.3" width="26.32" height="9.00" rx="0" fill="#F1E05A"/></g>
+<rect x="27.0" y="446.3" width="6.00" height="6.00" rx="1.6" fill="#00B4AB"/>
+<text x="38.0" y="452.4" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Dart 95%</text>
+<rect x="102.2" y="446.3" width="6.00" height="6.00" rx="1.6" fill="#F1E05A"/>
+<text x="113.2" y="452.4" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">JavaScript 5%</text>
+<line x1="27.0" y1="543.3" x2="521.3" y2="543.3" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="491.1" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">sm-crypto-mbt</text>
+<text x="135.5" y="491.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">纯 MoonBit 国密实现</text>
+<rect x="480.0" y="475.2" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="489.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2026</text>
+<rect x="27.0" y="503.4" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip5)"><rect x="27.0" y="503.4" width="412.00" height="9.00" rx="0" fill="#6CB6FF"/><rect x="438.7" y="503.4" width="82.68" height="9.00" rx="0" fill="#F1E05A"/></g>
+<rect x="27.0" y="523.5" width="6.00" height="6.00" rx="1.6" fill="#6CB6FF"/>
+<text x="38.0" y="529.6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">MoonBit 83%</text>
+<rect x="121.4" y="523.5" width="6.00" height="6.00" rx="1.6" fill="#F1E05A"/>
+<text x="132.4" y="529.6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">JavaScript 17%</text>
+<line x1="27.0" y1="620.5" x2="521.3" y2="620.5" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="1"/>
+<text x="27.0" y="568.2" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">gmssl-fast</text>
+<text x="112.8" y="568.3" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">基于 GmSSL 的 Python 扩展</text>
+<rect x="480.0" y="552.3" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="566.6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2026</text>
+<rect x="439.0" y="552.3" width="35.00" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="456.5" y="566.6" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 1</text>
+<rect x="27.0" y="580.6" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip6)"><rect x="27.0" y="580.6" width="363.80" height="9.00" rx="0" fill="#4B8BBE"/><rect x="390.5" y="580.6" width="131.00" height="9.00" rx="0" fill="#DEA584"/></g>
+<rect x="27.0" y="600.6" width="6.00" height="6.00" rx="1.6" fill="#4B8BBE"/>
+<text x="38.0" y="606.7" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Python 74%</text>
+<rect x="115.0" y="600.6" width="6.00" height="6.00" rx="1.6" fill="#DEA584"/>
+<text x="126.0" y="606.7" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">Rust 26%</text>
+<text x="27.0" y="645.4" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.8" font-weight="650" fill="#E9F1F9" text-anchor="start">hbuilderv-custom-endpoint</text>
+<text x="226.5" y="645.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8194A9" text-anchor="start">HBuilderX 扩展 · 自定义端点</text>
+<rect x="480.0" y="629.5" width="41.30" height="21.30" rx="10.65" fill="#FFFFFF" fill-opacity="0.04" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.08"/>
+<text x="500.6" y="643.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#8EA2B8" text-anchor="middle">2026</text>
+<rect x="439.0" y="629.5" width="35.00" height="21.30" rx="10.65" fill="#E3B341" fill-opacity="0.1" stroke="#E3B341" stroke-width="1" stroke-opacity="0.22"/>
+<text x="456.5" y="643.8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" fill="#E8BD55" text-anchor="middle">★ 1</text>
+<rect x="27.0" y="657.7" width="494.30" height="9.00" rx="4.5" fill="#FFFFFF" fill-opacity="0.05"/>
+<g clip-path="url(#barClip7)"><rect x="27.0" y="657.7" width="254.00" height="9.00" rx="0" fill="#4F9CF9"/><rect x="280.8" y="657.7" width="184.12" height="9.00" rx="0" fill="#F1E05A"/><rect x="464.6" y="657.7" width="43.53" height="9.00" rx="0" fill="#BC8CFF"/><rect x="507.9" y="657.7" width="13.64" height="9.00" rx="0" fill="#E34C26"/></g>
+<rect x="27.0" y="677.8" width="6.00" height="6.00" rx="1.6" fill="#4F9CF9"/>
+<text x="38.0" y="683.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">TypeScript 51%</text>
+<rect x="140.6" y="677.8" width="6.00" height="6.00" rx="1.6" fill="#F1E05A"/>
+<text x="151.6" y="683.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">JavaScript 37%</text>
+<rect x="254.2" y="677.8" width="6.00" height="6.00" rx="1.6" fill="#BC8CFF"/>
+<text x="265.2" y="683.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">CSS 9%</text>
+<rect x="316.6" y="677.8" width="6.00" height="6.00" rx="1.6" fill="#E34C26"/>
+<text x="327.6" y="683.9" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.6" font-weight="400" fill="#8EA2B8" text-anchor="start">HTML 3%</text>
+<rect x="591.3" y="30.5" width="7.00" height="7.00" rx="2.0" fill="#E3B341"/>
+<text x="606.3" y="39.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="16" font-weight="650" fill="#EEF4FA" text-anchor="start">Star 分布：认可度在哪</text>
+<g transform="translate(591.3,56.0) scale(0.925)"><circle cx="80.0" cy="80.0" r="60.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="15"/><circle cx="80.0" cy="80.0" r="60.0" fill="none" stroke="#00B4AB" stroke-width="15" stroke-dasharray="257.27 119.72" stroke-dashoffset="-0.00" transform="rotate(-90 80 80)"/><circle cx="80.0" cy="80.0" r="60.0" fill="none" stroke="#F05138" stroke-width="15" stroke-dasharray="61.13 315.86" stroke-dashoffset="-257.27" transform="rotate(-90 80 80)"/><circle cx="80.0" cy="80.0" r="60.0" fill="none" stroke="#41B883" stroke-width="15" stroke-dasharray="50.94 326.05" stroke-dashoffset="-318.40" transform="rotate(-90 80 80)"/><circle cx="80.0" cy="80.0" r="60.0" fill="none" stroke="#8B949E" stroke-width="15" stroke-dasharray="7.64 369.35" stroke-dashoffset="-369.35" transform="rotate(-90 80 80)"/><text x="80.0" y="76.0" text-anchor="middle" fill="#F2F7FC" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="31" font-weight="700" letter-spacing="-1">148</text><text x="80.0" y="96.0" text-anchor="middle" fill="#8FA3B8" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="9.5" font-weight="600" letter-spacing="1.8">STARS</text></g>
+<circle cx="761.30" cy="89.50" r="4.00" fill="#00B4AB"/>
+<text x="772.3" y="94.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#B7C4D3" text-anchor="start">Dart</text>
+<text x="854.0" y="94.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.0" font-weight="650" fill="#EDF4FA" text-anchor="end">101</text>
+<text x="895.0" y="94.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" font-weight="400" fill="#7D92A9" text-anchor="end">68%</text>
+<circle cx="761.30" cy="116.50" r="4.00" fill="#F05138"/>
+<text x="772.3" y="121.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#B7C4D3" text-anchor="start">Swift</text>
+<text x="854.0" y="121.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.0" font-weight="650" fill="#EDF4FA" text-anchor="end">24</text>
+<text x="895.0" y="121.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" font-weight="400" fill="#7D92A9" text-anchor="end">16%</text>
+<circle cx="761.30" cy="143.50" r="4.00" fill="#41B883"/>
+<text x="772.3" y="148.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#B7C4D3" text-anchor="start">Vue</text>
+<text x="854.0" y="148.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.0" font-weight="650" fill="#EDF4FA" text-anchor="end">20</text>
+<text x="895.0" y="148.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" font-weight="400" fill="#7D92A9" text-anchor="end">14%</text>
+<circle cx="761.30" cy="170.50" r="4.00" fill="#8B949E"/>
+<text x="772.3" y="175.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#B7C4D3" text-anchor="start">其他 3 种</text>
+<text x="854.0" y="175.5" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.0" font-weight="650" fill="#EDF4FA" text-anchor="end">3</text>
+<text x="895.0" y="175.3" font-family="'SF Mono', ui-monospace, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.0" font-weight="400" fill="#7D92A9" text-anchor="end">2%</text>
+<line x1="591.3" y1="212.0" x2="895.0" y2="212.0" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+<text x="591.3" y="238.4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8497AC" text-anchor="start">Star 主要来自 audio_manager（97）、</text>
+<text x="591.3" y="258.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="12.0" font-weight="400" fill="#8497AC" text-anchor="start">cover-moments（20）与 vue-video-demo（20）。</text>
+<rect x="591.3" y="331.1" width="7.00" height="7.00" rx="2.0" fill="#2DD4BF"/>
+<text x="606.3" y="339.6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="16" font-weight="650" fill="#EEF4FA" text-anchor="start">语言定位：什么放哪里</text>
+<text x="591.3" y="374.4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#79C0FF" text-anchor="start">Bio</text>
+<text x="591.3" y="391.7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#79C0FF" text-anchor="start">五个位置</text>
+<rect x="693.3" y="360.6" width="104.30" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.13"/>
+<circle cx="704.30" cy="373.95" r="3.00" fill="#00B4AB"/>
+<text x="713.3" y="378.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#F0F6FC" text-anchor="start">Flutter / Dart</text>
+<rect x="803.5" y="360.6" width="56.50" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.13"/>
+<circle cx="814.50" cy="373.95" r="3.00" fill="#DEA584"/>
+<text x="823.5" y="378.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#F0F6FC" text-anchor="start">Rust</text>
+<rect x="693.3" y="393.3" width="60.20" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.13"/>
+<circle cx="704.30" cy="406.65" r="3.00" fill="#F05138"/>
+<text x="713.3" y="410.9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#F0F6FC" text-anchor="start">Swift</text>
+<rect x="759.5" y="393.3" width="78.20" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.13"/>
+<circle cx="770.50" cy="406.65" r="3.00" fill="#6CB6FF"/>
+<text x="779.5" y="410.9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#F0F6FC" text-anchor="start">MoonBit</text>
+<rect x="693.3" y="426.0" width="118.40" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.055" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.13"/>
+<circle cx="704.30" cy="439.35" r="3.00" fill="#F1E05A"/>
+<text x="713.3" y="443.6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="600" fill="#F0F6FC" text-anchor="start">TypeScript / JS</text>
+<text x="591.3" y="480.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8FA3B8" text-anchor="start">README</text>
+<text x="591.3" y="497.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8FA3B8" text-anchor="start">徽章补充</text>
+<rect x="693.3" y="466.7" width="70.80" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<circle cx="704.30" cy="480.05" r="3.00" fill="#4B8BBE"/>
+<text x="713.3" y="484.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#B9C7D6" text-anchor="start">Python</text>
+<rect x="770.0" y="466.7" width="46.10" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<circle cx="781.00" cy="480.05" r="3.00" fill="#00ADD8"/>
+<text x="790.0" y="484.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#B9C7D6" text-anchor="start">Go</text>
+<rect x="822.1" y="466.7" width="72.80" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<circle cx="833.10" cy="480.05" r="3.00" fill="#8B949E"/>
+<text x="842.1" y="484.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#B9C7D6" text-anchor="start">C / C++</text>
+<rect x="693.3" y="499.3" width="62.90" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<circle cx="704.30" cy="512.65" r="3.00" fill="#A97BFF"/>
+<text x="713.3" y="516.9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#B9C7D6" text-anchor="start">Kotlin</text>
+<rect x="762.2" y="499.3" width="52.10" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.035" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.075"/>
+<circle cx="773.20" cy="512.65" r="3.00" fill="#41B883"/>
+<text x="782.2" y="516.9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#B9C7D6" text-anchor="start">Vue</text>
+<text x="591.3" y="553.8" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8FA3B8" text-anchor="start">构建物</text>
+<text x="591.3" y="571.0" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.5" font-weight="600" fill="#8FA3B8" text-anchor="start">不算主力</text>
+<rect x="693.3" y="540.0" width="64.10" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.055"/>
+<circle cx="704.30" cy="553.35" r="3.00" fill="#64788E"/>
+<text x="713.3" y="557.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#7F93A8" text-anchor="start">HTML</text>
+<rect x="763.3" y="540.0" width="54.10" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.055"/>
+<circle cx="774.30" cy="553.35" r="3.00" fill="#64788E"/>
+<text x="783.3" y="557.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#7F93A8" text-anchor="start">CSS</text>
+<rect x="823.5" y="540.0" width="69.30" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.055"/>
+<circle cx="834.50" cy="553.35" r="3.00" fill="#64788E"/>
+<text x="843.5" y="557.5" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#7F93A8" text-anchor="start">CMake</text>
+<rect x="693.3" y="572.7" width="58.40" height="26.70" rx="8.0" fill="#FFFFFF" fill-opacity="0.02" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.055"/>
+<circle cx="704.30" cy="586.05" r="3.00" fill="#64788E"/>
+<text x="713.3" y="590.2" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="550" fill="#7F93A8" text-anchor="start">Shell</text>
+<line x1="591.3" y1="614.4" x2="895.0" y2="614.4" stroke="#FFFFFF" stroke-opacity="0.055" stroke-width="1"/>
+<text x="591.3" y="639.9" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="400" fill="#7F93A8" text-anchor="start">排序依据是识别度与作品证据，不是仓库数量。Swift 代表</text>
+<text x="591.3" y="659.4" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Segoe UI', sans-serif" font-size="11.8" font-weight="400" fill="#7F93A8" text-anchor="start">早期星标作品，Rust / MoonBit 代表 2026 年的新投入。</text>
+</svg>
