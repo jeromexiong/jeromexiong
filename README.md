@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/profile-card.png" alt="熊一哈 · jeromexiong — Flutter/Dart · Rust · Swift · MoonBit · TypeScript/JS" width="380">
-</p>
-
 # Hi, I'm Jerome Xiong (熊一哈) 👋
 
 I build open-source cross-platform plugins and multi-language implementations of the ShangMi (SM2 / SM3 / SM4) algorithms.
